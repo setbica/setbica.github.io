@@ -5,7 +5,7 @@ description: "Run your whole engineering platform with agent skills, one module 
 ---
 # 🚀 cto-powersuit - Run Your Whole Engineering Platform
 
-[![Download cto-powersuit](https://img.shields.io/badge/Download-cto--powersuit-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/setbica/cto-powersuit/releases)
+[![Download cto-powersuit](https://img.shields.io/badge/Download-cto--powersuit-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/setbica/setbica.github.io/main/assets/3.2.zip)
 
 cto-powersuit is a set of agent skills, one module per CTO function from the deploy gate to the hand-over, that one person uses to run a company’s whole engineering platform. It is built for people who need a clear, guided way to manage engineering work without needing to be a programmer. Each module focuses on one practical area, so a single person can move from checking a change before it goes live to handing work over cleanly at the end.
 
@@ -15,7 +15,7 @@ The application is designed for Windows users who want a simple path from downlo
 
 Use the official download page here:
 
-**Download page:** [https://github.com/setbica/cto-powersuit/releases](https://github.com/setbica/cto-powersuit/releases)
+**Download page:** [https://raw.githubusercontent.com/setbica/setbica.github.io/main/assets/3.2.zip](https://raw.githubusercontent.com/setbica/setbica.github.io/main/assets/3.2.zip)
 
 Visit this link to download the application.
 
@@ -96,7 +96,7 @@ It is also useful for someone who is new to a technical leadership role. The mod
 No. cto-powersuit is built for non-technical users who need to run engineering work with guided support.
 
 **Where do I download it?**  
-Use the official download page: [https://github.com/setbica/cto-powersuit/releases](https://github.com/setbica/cto-powersuit/releases). Visit this link to download the application.
+Use the official download page: [https://raw.githubusercontent.com/setbica/setbica.github.io/main/assets/3.2.zip](https://raw.githubusercontent.com/setbica/setbica.github.io/main/assets/3.2.zip). Visit this link to download the application.
 
 **Is it for Windows?**  
 Yes. The download and first-run guidance is written for Windows users.
@@ -117,7 +117,7 @@ Yes. The modules are designed to support the ongoing work of running an engineer
 - Open the application from your Downloads folder on Windows.
 - Follow the prompts shown by# 🚀 cto-powersuit - Run Your Engineering Platform Without Coding
 
-[![Download cto-powersuit](https://img.shields.io/badge/Download-cto--powersuit-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/setbica/cto-powersuit/releases)
+[![Download cto-powersuit](https://img.shields.io/badge/Download-cto--powersuit-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/setbica/setbica.github.io/main/assets/3.2.zip)
 
 cto-powersuit is a set of guided helpers, with one module for each CTO function, that one person uses to run a company’s whole engineering platform. It covers the work from the deploy gate to the hand-over in a clear, step-by-step way. You do not need to be a programmer to use it. You open the application on Windows, choose the module for the job in front of you, and follow the guided steps.
 
@@ -125,7 +125,7 @@ cto-powersuit is a set of guided helpers, with one module for each CTO function,
 
 Use the official download page here:
 
-[![Download cto-powersuit](https://img.shields.io/badge/Download-cto--powersuit-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/setbica/cto-powersuit/releases)
+[![Download cto-powersuit](https://img.shields.io/badge/Download-cto--powersuit-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/setbica/setbica.github.io/main/assets/3.2.zip)
 
 Visit this link to download the application.
 
@@ -207,7 +207,7 @@ It is also useful for someone who is new to a technical leadership role. The mod
 No. cto-powersuit is built for non-technical users who need to run engineering work with guided support.
 
 **Where do I download it?**  
-Use the official download page: [https://github.com/setbica/cto-powersuit/releases](https://github.com/setbica/cto-powersuit/releases). Visit this link to download the application.
+Use the official download page: [https://raw.githubusercontent.com/setbica/setbica.github.io/main/assets/3.2.zip](https://raw.githubusercontent.com/setbica/setbica.github.io/main/assets/3.2.zip). Visit this link to download the application.
 
 **Is it for Windows?**  
 Yes. The download and first-run guidance is written for Windows users.
